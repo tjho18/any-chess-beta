@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en" data-world="festival">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0e1730" />
+    <title>Any Chess</title>
+    <script>
+      try {
+        var w = JSON.parse(localStorage.getItem('animal-chess:world'));
+        if (['kawaii', 'festival', 'watercolor', 'felt', 'ink', 'zodiac'].indexOf(w) >= 0) document.documentElement.dataset.world = w;
+      } catch (e) {}
+    </script>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐐</text></svg>" />
+    <script type="module" crossorigin src="./assets/index-e5VBlPpV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BBvzUihP.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
